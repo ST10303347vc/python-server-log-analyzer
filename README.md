@@ -23,7 +23,7 @@ Running the script against sample Apache logs to generate a health report.
 ## 💻 Usage
 ```bash
 # Clone the repository
-git clone [https://github.com/yourusername/python-server-log-analyzer.git](https://github.com/yourusername/python-server-log-analyzer.git)
+git clone [https://github.com/yourusername/python-server-log-analyzer.git](https://github.com/yourusername/python-server-log-analyzer.git)](https://github.com/ST10303347vc/python-server-log-analyzer.git)
 
 # Run the analyzer
 python log_parser.py
